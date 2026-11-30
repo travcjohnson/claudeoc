@@ -24,6 +24,15 @@
     { "source": "/gallery", "destination": "https://claudesocal.com/cities-orange-county", "permanent": true },
     { "source": "/gallery/", "destination": "https://claudesocal.com/cities-orange-county", "permanent": true },
     { "source": "/gallery/:path+", "destination": "https://claudesocal.com/cities-orange-county", "permanent": true },
-    { "source": "/gallery/:path+/", "destination": "https://claudesocal.com/cities-orange-county", "permanent": true }
+    { "source": "/gallery/:path+/", "destination": "https://claudesocal.com/cities-orange-county", "permanent": true },
+    { "source": "/training/", "destination": "/training", "permanent": true },
+    { "source": "/resources/", "destination": "/resources", "permanent": true },
+    { "source": "/interest/", "destination": "/interest", "permanent": true },
+    { "source": "/training-interest/", "destination": "/training-interest", "permanent": true },
+    { "source": "/training-thanks/", "destination": "/training-thanks", "permanent": true },
+    { "source": "/sb/", "destination": "/sb", "permanent": true },
+    { "source": "/sb/:path+/", "destination": "/sb/:path+", "permanent": true },
+    { "source": "/claude-for-leaders/", "destination": "/claude-for-leaders", "permanent": true },
+    { "source": "/claude-for-leaders/:path+/", "destination": "/claude-for-leaders/:path+", "permanent": true }
   ]
 }
